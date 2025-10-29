@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\tdi\\ECUS\\ECUS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ECUS||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\configapp\\companyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\configapp\\companyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\configapp\\companyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\configapp\\companyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\mic\\listmicfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\mic\\listmicfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|d:\\code\\tdi\\ecus\\ecus\\ecus\\childform\\mic\\listmicfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\mic\\listmicfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\mic\\quanlyfileimportfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\mic\\quanlyfileimportfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\mic\\quanlyfileimportfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\mic\\quanlyfileimportfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\library\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\library\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\mic\\listmicfrm.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\mic\\listmicfrm.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\auth\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\auth\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\auth\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\auth\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\childform\\auth\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\childform\\auth\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|D:\\Code\\tdi\\ECUS\\ECUS\\ecus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|d:\\code\\tdi\\ecus\\ecus\\ecus\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{04AEE8C6-B131-439B-A0C1-56F2DD84A17C}|ECUS\\ECUS.csproj|solutionrelative:ecus\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QuanLyFileImportFrm.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs",
+              "RelativeToolTip": "ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAewJcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:54:11.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuanLyFileImportFrm.cs [Design]",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs [Design]",
+              "RelativeToolTip": "ECUS\\ChildForm\\MIC\\QuanLyFileImportFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:43:43.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "ECUS\\MainForm.Designer.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\MainForm.Designer.cs",
+              "RelativeToolTip": "ECUS\\MainForm.Designer.cs",
+              "ViewState": "AgIAAC0CAAAAAAAAAAAnwEECAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:43:15.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Data.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\Library\\Data.cs",
+              "RelativeDocumentMoniker": "ECUS\\Library\\Data.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\Library\\Data.cs",
+              "RelativeToolTip": "ECUS\\Library\\Data.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAuwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T13:30:10.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ECUS",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ECUS.csproj",
+              "RelativeDocumentMoniker": "ECUS\\ECUS.csproj",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ECUS.csproj",
+              "RelativeToolTip": "ECUS\\ECUS.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-11T13:29:15.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\Auth\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\Auth\\LoginForm.Designer.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\Auth\\LoginForm.Designer.cs",
+              "RelativeToolTip": "ECUS\\ChildForm\\Auth\\LoginForm.Designer.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAnwMgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:54:05.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\Auth\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\Auth\\LoginForm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\Auth\\LoginForm.cs",
+              "RelativeToolTip": "ECUS\\ChildForm\\Auth\\LoginForm.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwIAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:53:31.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\Auth\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\Auth\\LoginForm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\Auth\\LoginForm.cs [Design]",
+              "RelativeToolTip": "ECUS\\ChildForm\\Auth\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:53:29.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ListMICFrm.Designer.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\ListMICFrm.Designer.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\MIC\\ListMICFrm.Designer.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\ListMICFrm.Designer.cs",
+              "RelativeToolTip": "ECUS\\ChildForm\\MIC\\ListMICFrm.Designer.cs",
+              "ViewState": "AgIAAPsDAAAAAAAAAAAnwAoEAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T00:46:00.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\Program.cs",
+              "RelativeDocumentMoniker": "ECUS\\Program.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\Program.cs",
+              "RelativeToolTip": "ECUS\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvxQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:51:39.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ListMICFrm.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\ListMICFrm.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\MIC\\ListMICFrm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\ListMICFrm.cs",
+              "RelativeToolTip": "ECUS\\ChildForm\\MIC\\ListMICFrm.cs",
+              "ViewState": "AgIAACIFAAAAAAAAAAAhwDMFAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:58:08.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompanyInfo.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs",
+              "RelativeToolTip": "ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAnwMIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:54:55.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\MainForm.cs",
+              "RelativeDocumentMoniker": "ECUS\\MainForm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\MainForm.cs",
+              "RelativeToolTip": "ECUS\\MainForm.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:54:49.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\MainForm.cs",
+              "RelativeDocumentMoniker": "ECUS\\MainForm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\MainForm.cs [Design]",
+              "RelativeToolTip": "ECUS\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:54:48.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListMICFrm.cs [Design]",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\ListMICFrm.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\MIC\\ListMICFrm.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\MIC\\ListMICFrm.cs [Design]",
+              "RelativeToolTip": "ECUS\\ChildForm\\MIC\\ListMICFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:58:04.546Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "3e0ee5c9-f48d-4c06-ab74-dbbe7b7e3055",
+        "Display": 1,
+        "X": 98,
+        "Y": 224,
+        "Width": 1454,
+        "Height": 719,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompanyInfo.cs [Design]",
+              "DocumentMoniker": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs",
+              "RelativeDocumentMoniker": "ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs",
+              "ToolTip": "D:\\Code\\tdi\\ECUS\\ECUS\\ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs [Design]",
+              "RelativeToolTip": "ECUS\\ChildForm\\ConfigApp\\CompanyInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:54:54.523Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

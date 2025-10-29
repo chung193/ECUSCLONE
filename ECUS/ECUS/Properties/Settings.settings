@@ -1,0 +1,36 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="ECUS.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="username" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="password" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="is_admin" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="is_login" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="server" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">WINDOWS-PC</Value>
+    </Setting>
+    <Setting Name="database" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">ECUS</Value>
+    </Setting>
+    <Setting Name="test_server" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">DESKTOP-LGS5T2O\SQL2019</Value>
+    </Setting>
+    <Setting Name="test_database" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">ECUSCLONE</Value>
+    </Setting>
+    <Setting Name="pro_server" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">WINDOWS-PC</Value>
+    </Setting>
+    <Setting Name="pro_database" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">ECUS</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
